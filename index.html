@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<title>Tạo hợp đồng LOVETEX</title>
+<meta name="claude:search" content="Biểu mẫu tạo hợp đồng nguyên tắc mua bán hàng hóa của LOVETEX. Điền số hợp đồng, ngày, hiệu lực, thông tin khách hàng, địa chỉ giao hàng và tài khoản ngân hàng, xem trước rồi xuất file Word. Có bản tiếng Việt, song ngữ Việt - Trung phồn thể và song ngữ Việt - Anh. Contract generator, mẫu hợp đồng.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1c1221);--ink:light-dark(#1a0f1f,#f6eff8);--soft:light-dark(#66566d,#c0afc8);--line:light-dark(#b7a9be,#6b5775);--field:light-dark(#fff,#2a1c31);--desk:#2b1833;--act:light-dark(#b3214a,#ff8fa3);--on:light-dark(#fff,#1a0f1f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Inter Tight",Inter,sans-serif;line-height:1.1;margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+button{min-height:44px;padding:8px 16px;border:1px solid var(--line);border-radius:6px;background:transparent;cursor:pointer}
+button.main{background:var(--act);border-color:var(--act);color:var(--on);font-weight:600}
+button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid var(--act);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+main{display:grid;grid-template-columns:minmax(0,1fr)}
+#form{padding:24px 16px 0}
+h1{font-size:32px;font-weight:600}
+.lead{margin:8px 0 18px;color:var(--soft)}
+fieldset{border:0;padding:0;margin:0 0 26px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+legend{font:600 20px/1.2 "Inter Tight",Inter,sans-serif;padding:0;margin-bottom:10px}
+label{display:block;font-size:14px;font-weight:500}
+label.w,.w{grid-column:1/-1}
+input,select,textarea{display:block;width:100%;min-height:44px;margin-top:4px;padding:9px 11px;border:1px solid var(--line);border-radius:6px;background:var(--field);font-size:16px;font-weight:400}
+textarea{resize:vertical}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:end}.row>label{flex:1 1 180px}
+.hint{font-size:14px;color:var(--soft);margin:0}
+details{border-top:1px solid var(--line);padding:4px 0 14px}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+details fieldset{margin-bottom:8px}
+#terms textarea{font-size:15px;line-height:1.5;min-height:340px}
+#bar{position:sticky;bottom:0;margin:0 -16px;padding:12px 16px;background:var(--bg);border-top:1px solid var(--line);z-index:2}
+#bar .row{align-items:center}#bar .main{flex:1 1 200px}
+#msg{margin:0 0 8px;font-size:14px}
+#desk{background:var(--desk);padding:24px 12px 40px}
+#desk h2{color:#fff;font-size:20px;max-width:794px;margin:0 auto 6px}
+#desk .key{color:#e2d3e8;font-size:14px;max-width:794px;margin:0 auto 14px}
+#paper{background:#fff;color:#111;color-scheme:light;max-width:794px;margin:auto;padding:clamp(20px,6vw,68px) clamp(16px,6vw,68px);font:16px/1.45 "Times New Roman",Times,"PMingLiU","Noto Serif TC",serif;overflow-wrap:anywhere}
+#paper p{margin:0 0 6px;text-align:justify}#paper .c{text-align:center}#paper .l{text-align:left}#paper .h{font-weight:700;margin-top:14px;text-align:left}
+#paper .t{font-size:21px;font-weight:700;margin-top:18px}#paper .b{font-weight:700}#paper .u span{border-bottom:1px solid #111;padding-bottom:2px}
+#paper mark{background:#fde0e6;color:inherit}#paper mark.x{background:#ffe9a8}
+#paper .sig{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}#paper .sig p{text-align:center}#paper .gap{height:90px}
+@media(min-width:1000px){main{grid-template-columns:minmax(400px,5fr) minmax(0,7fr);height:100vh}#form,#desk{overflow-y:auto;height:100vh}#form{padding:28px 28px 0}#bar{margin:0 -28px;padding:12px 28px}#desk{padding:28px 28px 60px}}
+@media(max-width:420px){fieldset{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main>
+<form id="form" autocomplete="off">
+<h1>Tạo hợp đồng LOVETEX</h1>
+<p class="lead">Điền chỗ trống, xem trước, rồi xuất file Word. Các điều khoản giữ nguyên cho mọi khách hàng.</p>
+
+<fieldset><legend>Hợp đồng</legend>
+<label class="w">Số hợp đồng<input id="so" placeholder="Ví dụ: 01/2026/HĐNT-LOVETEX"></label>
+<label>Ngày làm hợp đồng<input id="ngay" type="date"></label>
+<label>Ngôn ngữ<select id="lang"><option value="vi">Tiếng Việt</option><option value="bi">Song ngữ Việt - 中文</option><option value="en">Song ngữ Việt - Anh</option></select></label>
+<label>Hiệu lực từ ngày<input id="tu" type="date"></label>
+<label>Đến hết ngày<input id="den" type="date"></label>
+<div class="w row"><button type="button" data-y="1">Hiệu lực 1 năm</button><button type="button" data-y="2">2 năm</button><button type="button" data-y="3">3 năm</button></div>
+</fieldset>
+
+<fieldset><legend>Khách hàng (Bên B)</legend>
+<div class="w row"><label>Khách đã lưu<select id="kh"></select></label><button type="button" id="luu">Lưu khách này</button><button type="button" id="xoa">Xóa khỏi danh sách</button></div>
+<label class="w">Tên công ty<input id="bTen"></label>
+<label class="w">Tên tiếng Anh (nếu có, chỉ hiện ở bản Việt - Anh)<input id="bEn"></label>
+<label class="w">Địa chỉ<input id="bDc"></label>
+<label>Mã số thuế<input id="bMst" inputmode="numeric"></label>
+<label>Điện thoại<input id="bDt" inputmode="tel"></label>
+<label>Người đại diện<input id="bDd"></label>
+<label>Chức vụ<input id="bCv"></label>
+<label class="w">Email<input id="bEm" inputmode="email"></label>
+<label>Số tài khoản khách hàng<input id="bTk" inputmode="numeric"></label>
+<label>Ngân hàng, chi nhánh<input id="bNh"></label>
+</fieldset>
+
+<fieldset><legend>Giao hàng</legend>
+<label class="w">Địa chỉ giao hàng<input id="gDc"></label>
+<div class="w"><button type="button" id="same">Lấy theo địa chỉ công ty</button></div>
+<label>Người nhận hàng<input id="gNg"></label>
+<label>Điện thoại người nhận<input id="gDt" inputmode="tel"></label>
+</fieldset>
+
+<fieldset><legend>Người ký bên LOVETEX (Bên A)</legend>
+<label>Người đại diện<input id="aDd"></label>
+<label>Chức vụ<input id="aCv"></label>
+</fieldset>
+
+<fieldset><legend>Tài khoản LOVETEX nhận tiền</legend>
+<label class="w">Chủ tài khoản<input id="aCtk"></label>
+<label>Số tài khoản<input id="aTk" inputmode="numeric"></label>
+<label>Ngân hàng, chi nhánh<input id="aNh"></label>
+</fieldset>
+
+<details id="benA"><summary>Thông tin LOVETEX (Bên A)</summary><fieldset>
+<label class="w">Tên công ty<input id="aTen"></label>
+<label class="w">Tên tiếng Anh<input id="aEn"></label>
+<label class="w">Địa chỉ<input id="aDc"></label>
+<label>Mã số thuế<input id="aMst"></label>
+<label>Điện thoại<input id="aDt"></label>
+<label class="w">Email<input id="aEm"></label>
+</fieldset></details>
+
+<details id="terms"><summary>Sửa điều khoản cố định</summary>
+<p class="hint">Dòng bắt đầu bằng # là tiêu đề điều. Mỗi dòng là một đoạn. Giữ nguyên các mã trong ngoặc như {DIA_CHI_GIAO}, trang tự thay bằng thông tin đã điền. Dòng bắt đầu bằng @ chỉ hiện ở bản song ngữ.</p>
+<label>Tiếng Việt<textarea id="tVi" spellcheck="false"></textarea></label><br>
+<label>中文<textarea id="tZh" lang="zh-Hant" spellcheck="false"></textarea></label><br>
+<label>English<textarea id="tEn" lang="en" spellcheck="false"></textarea></label>
+<p class="hint" id="cnt"></p>
+<p><button type="button" id="reset">Khôi phục điều khoản gốc</button></p>
+</details>
+
+<p class="hint">Thông tin đã nhập chỉ lưu trong trình duyệt trên máy này.</p><br>
+<div id="bar"><p id="msg" role="status"></p><div class="row"><button class="main" id="out">Xuất file Word</button><button type="button" id="new">Hợp đồng mới</button></div></div>
+</form>
+<section id="desk"><h2>Xem trước</h2><p class="key">Hồng: thông tin bạn điền. Vàng: còn trống, file Word sẽ để dấu chấm để ghi tay. Màu không in ra file.</p><div id="paper"></div></section>
+</main>
+
+<script type="text/plain" id="dVi"># ĐIỀU 1. HÀNG HÓA
+1.1. Bên A đồng ý bán và Bên B đồng ý mua sản phẩm băng gai dính (băng nhám xé, Hook & Loop) và các phụ kiện liên quan do Bên A sản xuất hoặc cung cấp (sau đây gọi là "Hàng hóa").
+1.2. Tên hàng, quy cách, màu sắc, số lượng, đơn giá và thời gian giao hàng của từng lần mua được ghi trong Đơn đặt hàng, Báo giá hoặc Phụ lục được hai Bên xác nhận. Các tài liệu này là phần không tách rời của Hợp đồng.
+# ĐIỀU 2. ĐẶT HÀNG
+2.1. Bên B gửi Đơn đặt hàng cho Bên A bằng văn bản hoặc email. Đơn đặt hàng có giá trị ràng buộc hai Bên kể từ khi Bên A xác nhận bằng văn bản hoặc email.
+2.2. Sau khi Đơn đặt hàng được xác nhận, việc thay đổi hoặc hủy đơn phải được Bên A đồng ý. Bên B thanh toán các chi phí thực tế, hợp lý mà Bên A đã bỏ ra cho nguyên liệu và sản xuất của phần bị thay đổi hoặc hủy.
+2.3. Nếu Đơn đặt hàng có nội dung khác với Hợp đồng này, nội dung trong Đơn đặt hàng đã được hai Bên xác nhận được ưu tiên áp dụng cho riêng đơn hàng đó.
+# ĐIỀU 3. GIÁ
+3.1. Đơn giá áp dụng theo Báo giá hoặc Đơn đặt hàng được hai Bên xác nhận.
+3.2. Thuế giá trị gia tăng được tính theo thuế suất do pháp luật quy định tại thời điểm lập hóa đơn.
+3.3. Khi điều chỉnh giá, Bên A thông báo trước cho Bên B bằng văn bản hoặc email. Giá mới không áp dụng cho Đơn đặt hàng đã được xác nhận trước đó.
+# ĐIỀU 4. THANH TOÁN
+4.1. Bên B thanh toán bằng chuyển khoản theo thời hạn ghi trong Đơn đặt hàng được xác nhận. Nếu Đơn đặt hàng không ghi thời hạn, Bên B thanh toán 100% giá trị đơn hàng trước khi giao hàng.
+4.2. Tài khoản nhận thanh toán của Bên A:
+Chủ tài khoản: {A_CHU_TK}
+Số tài khoản: {A_SO_TK}
+Ngân hàng: {A_NGAN_HANG}
+4.3. Mọi thay đổi về tài khoản nhận thanh toán chỉ có hiệu lực khi có văn bản do người đại diện hợp pháp của Bên A ký tên và đóng dấu.
+4.4. Bên A xuất hóa đơn điện tử giá trị gia tăng hợp lệ cho Bên B theo quy định của pháp luật.
+4.5. Nếu Bên B chậm thanh toán, Bên B phải trả tiền lãi trên số tiền chậm trả tương ứng với thời gian chậm trả theo quy định của pháp luật. Bên A có quyền tạm ngừng giao các đơn hàng tiếp theo cho đến khi Bên B thanh toán đủ số tiền quá hạn.
+# ĐIỀU 5. GIAO NHẬN HÀNG
+5.1. Địa điểm giao hàng: {DIA_CHI_GIAO}
+5.2. Người nhận hàng: {NGUOI_NHAN}. Điện thoại: {DT_NGUOI_NHAN}
+5.3. Thời gian giao hàng và bên chịu chi phí vận chuyển thực hiện theo Đơn đặt hàng được xác nhận.
+5.4. Khi nhận hàng, Bên B kiểm tra số lượng, quy cách, tình trạng bên ngoài của Hàng hóa và ký Phiếu giao hàng. Rủi ro đối với Hàng hóa chuyển sang Bên B kể từ khi Bên B hoặc người được Bên B ủy quyền ký nhận.
+5.5. Nếu thay đổi địa điểm hoặc người nhận hàng, Bên B phải thông báo cho Bên A bằng văn bản hoặc email trước khi giao hàng và chịu chi phí phát sinh, nếu có.
+# ĐIỀU 6. CHẤT LƯỢNG VÀ KHIẾU NẠI
+6.1. Hàng hóa phải đúng với mẫu đã được hai Bên duyệt hoặc tiêu chuẩn kỹ thuật ghi trong Đơn đặt hàng.
+6.2. Khiếu nại về số lượng, quy cách và tình trạng bên ngoài phải được ghi trên Phiếu giao hàng khi nhận hàng. Khiếu nại về chất lượng phải gửi cho Bên A bằng văn bản hoặc email trong vòng 07 (bảy) ngày kể từ ngày nhận hàng, kèm hình ảnh và mẫu lỗi.
+6.3. Nếu lỗi được xác định thuộc về Bên A, Bên A đổi hàng, giao bù hoặc giảm giá trị thanh toán tương ứng với phần hàng bị lỗi theo thỏa thuận của hai Bên.
+6.4. Bên A không chịu trách nhiệm đối với hư hỏng do Bên B bảo quản, gia công hoặc sử dụng không đúng hướng dẫn.
+# ĐIỀU 7. QUYỀN VÀ NGHĨA VỤ CỦA BÊN A
+7.1. Giao hàng đúng chủng loại, số lượng, chất lượng và thời hạn đã xác nhận.
+7.2. Cung cấp hóa đơn, chứng từ và tài liệu liên quan đến Hàng hóa theo thỏa thuận.
+7.3. Thông báo kịp thời cho Bên B khi có nguy cơ chậm giao hàng và phối hợp tìm phương án xử lý.
+7.4. Được thanh toán đầy đủ, đúng hạn theo Hợp đồng.
+# ĐIỀU 8. QUYỀN VÀ NGHĨA VỤ CỦA BÊN B
+8.1. Cung cấp chính xác, đầy đủ thông tin đặt hàng, giao hàng và xuất hóa đơn.
+8.2. Nhận hàng và thanh toán đúng thời hạn theo thỏa thuận.
+8.3. Bố trí người nhận hàng và điều kiện nhận hàng phù hợp tại địa điểm giao hàng.
+8.4. Được nhận hàng đúng thỏa thuận và khiếu nại theo Điều 6 của Hợp đồng.
+# ĐIỀU 9. PHẠT VI PHẠM VÀ BỒI THƯỜNG THIỆT HẠI
+9.1. Bên vi phạm nghĩa vụ Hợp đồng phải chịu phạt 8% (tám phần trăm) giá trị phần nghĩa vụ bị vi phạm, trừ trường hợp được miễn trách nhiệm theo Hợp đồng hoặc pháp luật.
+9.2. Ngoài tiền phạt, bên vi phạm phải bồi thường thiệt hại thực tế, trực tiếp phát sinh do hành vi vi phạm theo quy định của pháp luật.
+9.3. Đối với việc chậm thanh toán, tiền lãi chậm trả tại khoản 4.5 được áp dụng thay cho tiền phạt tại khoản 9.1.
+# ĐIỀU 10. BẤT KHẢ KHÁNG
+10.1. Một Bên được miễn trách nhiệm khi không thể thực hiện nghĩa vụ do sự kiện xảy ra khách quan, không thể lường trước và không thể khắc phục được dù đã áp dụng mọi biện pháp cần thiết, như thiên tai, dịch bệnh, hỏa hoạn, chiến tranh hoặc quyết định của cơ quan nhà nước có thẩm quyền.
+10.2. Bên gặp sự kiện bất khả kháng phải thông báo cho Bên kia bằng văn bản hoặc email trong vòng 07 (bảy) ngày kể từ ngày xảy ra sự kiện.
+# ĐIỀU 11. BẢO MẬT
+11.1. Hai Bên giữ bí mật các thông tin về giá, đơn hàng, mẫu mã, kỹ thuật và thông tin kinh doanh nhận được từ Bên kia, không tiết lộ cho bên thứ ba nếu chưa được đồng ý bằng văn bản, trừ khi pháp luật yêu cầu.
+11.2. Nghĩa vụ bảo mật tiếp tục có hiệu lực sau khi Hợp đồng chấm dứt.
+# ĐIỀU 12. HIỆU LỰC VÀ CHẤM DỨT HỢP ĐỒNG
+12.1. Hợp đồng có hiệu lực từ ngày {TU_NGAY} đến hết ngày {DEN_NGAY}. Việc gia hạn được lập thành Phụ lục có chữ ký và đóng dấu của hai Bên.
+12.2. Mỗi Bên có quyền chấm dứt Hợp đồng trước thời hạn bằng cách thông báo bằng văn bản cho Bên kia trước ít nhất 30 (ba mươi) ngày.
+12.3. Khi Hợp đồng hết hạn hoặc chấm dứt, hai Bên vẫn phải hoàn thành các Đơn đặt hàng đã được xác nhận và các khoản thanh toán còn lại.
+# ĐIỀU 13. GIẢI QUYẾT TRANH CHẤP
+13.1. Hợp đồng được điều chỉnh theo pháp luật Việt Nam.
+13.2. Tranh chấp phát sinh trước hết được giải quyết bằng thương lượng. Nếu không đạt được thỏa thuận trong vòng 30 (ba mươi) ngày kể từ ngày một Bên gửi thông báo tranh chấp, mỗi Bên có quyền đưa vụ việc ra Tòa án có thẩm quyền nơi Bên A đặt trụ sở.
+# ĐIỀU 14. ĐIỀU KHOẢN CHUNG
+14.1. Mọi sửa đổi, bổ sung Hợp đồng phải được lập thành văn bản và có chữ ký, đóng dấu của hai Bên.
+14.2. Hợp đồng được lập thành 02 (hai) bản có giá trị pháp lý như nhau, mỗi Bên giữ 01 (một) bản.
+@14.3. Hợp đồng được lập bằng tiếng Việt và {NGON_NGU_2}. Nếu có sự khác nhau giữa hai ngôn ngữ, bản tiếng Việt được ưu tiên áp dụng.</script>
+<script type="text/plain" id="dZh"># 第一條 貨物
+1.1. 甲方同意出售、乙方同意購買由甲方生產或供應之黏扣帶（Hook & Loop）及相關配件（以下簡稱「貨物」）。
+1.2. 每次採購之品名、規格、顏色、數量、單價及交貨時間，載於經雙方確認之訂單、報價單或附件。上述文件為本合約不可分割之一部分。
+# 第二條 訂購
+2.1. 乙方以書面或電子郵件向甲方發出訂單。訂單自甲方以書面或電子郵件確認時起對雙方具有約束力。
+2.2. 訂單確認後，變更或取消訂單須經甲方同意。乙方應支付甲方就變更或取消部分已投入原料及生產之實際合理費用。
+2.3. 訂單內容與本合約不一致時，經雙方確認之訂單內容僅就該筆訂單優先適用。
+# 第三條 價格
+3.1. 單價依經雙方確認之報價單或訂單執行。
+3.2. 增值稅依開立發票時法律規定之稅率計算。
+3.3. 甲方調整價格時，應事先以書面或電子郵件通知乙方。新價格不適用於先前已確認之訂單。
+# 第四條 付款
+4.1. 乙方依經確認訂單所載期限以銀行轉帳方式付款。訂單未載明付款期限者，乙方應於交貨前支付訂單金額之100%。
+4.2. 甲方收款帳戶：
+戶名：{A_CHU_TK}
+帳號：{A_SO_TK}
+銀行：{A_NGAN_HANG}
+4.3. 收款帳戶如有變更，須有甲方合法代表人簽名並蓋章之書面文件方為有效。
+4.4. 甲方依法律規定向乙方開立合法之增值稅電子發票。
+4.5. 乙方逾期付款時，應依法律規定按逾期金額及逾期期間支付利息。甲方有權暫停交付後續訂單，直至乙方付清逾期款項。
+# 第五條 交貨與收貨
+5.1. 交貨地點：{DIA_CHI_GIAO}
+5.2. 收貨人：{NGUOI_NHAN}。電話：{DT_NGUOI_NHAN}
+5.3. 交貨時間及運費負擔方依經確認之訂單執行。
+5.4. 收貨時，乙方應檢查貨物之數量、規格及外觀狀況，並簽署送貨單。貨物風險自乙方或其授權人簽收時起轉移予乙方。
+5.5. 如變更交貨地點或收貨人，乙方應於交貨前以書面或電子郵件通知甲方，並負擔由此產生之費用（如有）。
+# 第六條 品質與異議
+6.1. 貨物應符合經雙方核可之樣品或訂單所載之技術標準。
+6.2. 對數量、規格及外觀狀況之異議，應於收貨時註記於送貨單。對品質之異議，應於收貨日起07（七）日內以書面或電子郵件向甲方提出，並附照片及瑕疵樣品。
+6.3. 經認定瑕疵屬甲方責任者，甲方依雙方協議就瑕疵部分予以換貨、補貨或相應減少貨款。
+6.4. 因乙方保管、加工或使用不符合說明所致之損壞，甲方不負責任。
+# 第七條 甲方之權利與義務
+7.1. 依已確認之種類、數量、品質及期限交貨。
+7.2. 依約定提供與貨物相關之發票、單據及文件。
+7.3. 有延遲交貨之虞時，及時通知乙方並配合尋求處理方案。
+7.4. 依本合約按時足額收取貨款。
+# 第八條 乙方之權利與義務
+8.1. 準確、完整地提供訂購、交貨及開立發票所需之資訊。
+8.2. 依約定期限收貨並付款。
+8.3. 於交貨地點安排收貨人員及適當之收貨條件。
+8.4. 依約定收取貨物，並依本合約第六條提出異議。
+# 第九條 違約金與損害賠償
+9.1. 違反合約義務之一方，應支付違約部分義務價值8%（百分之八）之違約金，但依本合約或法律免責者除外。
+9.2. 除違約金外，違約方應依法律規定賠償因違約行為所生之實際直接損失。
+9.3. 逾期付款時，適用第4.5款之逾期利息，以代替第9.1款之違約金。
+# 第十條 不可抗力
+10.1. 因客觀發生、無法預見且已採取一切必要措施仍無法克服之事件，如天災、疫病、火災、戰爭或主管機關之決定，致一方無法履行義務者，該方免除責任。
+10.2. 遭遇不可抗力之一方，應於事件發生之日起07（七）日內以書面或電子郵件通知他方。
+# 第十一條 保密
+11.1. 雙方應對自他方取得之價格、訂單、樣式、技術及商業資訊保密，未經書面同意不得向第三方揭露，但法律要求者除外。
+11.2. 保密義務於合約終止後繼續有效。
+# 第十二條 合約效力與終止
+12.1. 本合約自{TU_NGAY}起至{DEN_NGAY}止有效。展期應另立附件，並經雙方簽名蓋章。
+12.2. 任一方得提前終止本合約，但應至少於30（三十）日前以書面通知他方。
+12.3. 合約期滿或終止時，雙方仍應完成已確認之訂單及剩餘款項之支付。
+# 第十三條 爭議解決
+13.1. 本合約受越南法律管轄。
+13.2. 爭議應先以協商方式解決。自一方發出爭議通知之日起30（三十）日內未能達成協議者，任一方有權向甲方總部所在地有管轄權之法院提起訴訟。
+# 第十四條 一般條款
+14.1. 本合約之任何修改或補充，均須以書面作成並經雙方簽名蓋章。
+14.2. 本合約一式02（二）份，具有同等法律效力，雙方各執01（一）份。
+@14.3. 本合約以越南文及中文作成。兩種文字如有歧異，以越南文為準。</script>
+<script type="text/plain" id="dEn"># ARTICLE 1. GOODS
+1.1. Party A agrees to sell and Party B agrees to purchase hook and loop fasteners and related accessories manufactured or supplied by Party A (hereinafter referred to as the "Goods").
+1.2. The description, specifications, color, quantity, unit price and delivery time for each purchase shall be stated in the Purchase Order, Quotation or Appendix confirmed by both Parties. These documents form an integral part of this Contract.
+# ARTICLE 2. ORDERS
+2.1. Party B shall send Purchase Orders to Party A in writing or by email. A Purchase Order becomes binding on both Parties once Party A confirms it in writing or by email.
+2.2. After a Purchase Order has been confirmed, any change or cancellation requires Party A's consent. Party B shall pay the actual and reasonable costs that Party A has incurred for materials and production of the changed or cancelled portion.
+2.3. If a Purchase Order differs from this Contract, the terms of the Purchase Order confirmed by both Parties shall prevail for that order only.
+# ARTICLE 3. PRICE
+3.1. Unit prices shall be those stated in the Quotation or Purchase Order confirmed by both Parties.
+3.2. Value added tax shall be calculated at the rate prescribed by law at the time the invoice is issued.
+3.3. Party A shall notify Party B in advance, in writing or by email, of any price adjustment. New prices shall not apply to Purchase Orders confirmed earlier.
+# ARTICLE 4. PAYMENT
+4.1. Party B shall pay by bank transfer within the period stated in the confirmed Purchase Order. If the Purchase Order states no payment period, Party B shall pay 100% of the order value before delivery.
+4.2. Party A's bank account for payment:
+Account holder: {A_CHU_TK}
+Account number: {A_SO_TK}
+Bank: {A_NGAN_HANG}
+4.3. Any change to the bank account for payment shall be valid only if made in a document signed by Party A's lawful representative and bearing Party A's seal.
+4.4. Party A shall issue valid electronic value added tax invoices to Party B in accordance with the law.
+4.5. If Party B pays late, Party B shall pay interest on the overdue amount for the period of delay in accordance with the law. Party A may suspend delivery of subsequent orders until Party B has paid the overdue amount in full.
+# ARTICLE 5. DELIVERY AND RECEIPT
+5.1. Place of delivery: {DIA_CHI_GIAO}
+5.2. Consignee: {NGUOI_NHAN}. Telephone: {DT_NGUOI_NHAN}
+5.3. The delivery time and the Party bearing transport costs shall be as stated in the confirmed Purchase Order.
+5.4. On receipt, Party B shall check the quantity, specifications and external condition of the Goods and sign the Delivery Note. Risk in the Goods passes to Party B when Party B or its authorized person signs for receipt.
+5.5. If the place of delivery or the consignee changes, Party B shall notify Party A in writing or by email before delivery and shall bear any additional costs.
+# ARTICLE 6. QUALITY AND CLAIMS
+6.1. The Goods shall conform to the sample approved by both Parties or the technical standards stated in the Purchase Order.
+6.2. Claims concerning quantity, specifications or external condition shall be recorded on the Delivery Note upon receipt. Claims concerning quality shall be sent to Party A in writing or by email within 07 (seven) days from the date of receipt, together with photographs and defective samples.
+6.3. If the defect is determined to be the responsibility of Party A, Party A shall replace the Goods, make a supplementary delivery or reduce the payment for the defective portion as agreed by both Parties.
+6.4. Party A shall not be liable for damage caused by Party B's storage, processing or use of the Goods contrary to instructions.
+# ARTICLE 7. RIGHTS AND OBLIGATIONS OF PARTY A
+7.1. To deliver Goods of the confirmed type, quantity and quality within the confirmed time.
+7.2. To provide invoices, vouchers and documents relating to the Goods as agreed.
+7.3. To notify Party B promptly of any risk of late delivery and cooperate in finding a solution.
+7.4. To receive full and timely payment under this Contract.
+# ARTICLE 8. RIGHTS AND OBLIGATIONS OF PARTY B
+8.1. To provide accurate and complete information for ordering, delivery and invoicing.
+8.2. To take delivery and make payment on time as agreed.
+8.3. To arrange a consignee and suitable receiving conditions at the place of delivery.
+8.4. To receive Goods as agreed and to make claims under Article 6 of this Contract.
+# ARTICLE 9. PENALTY AND COMPENSATION FOR DAMAGE
+9.1. A Party in breach of a contractual obligation shall pay a penalty of 8% (eight percent) of the value of the obligation breached, unless exempted from liability under this Contract or the law.
+9.2. In addition to the penalty, the breaching Party shall compensate for the actual and direct damage caused by the breach in accordance with the law.
+9.3. For late payment, the interest in Clause 4.5 shall apply in place of the penalty in Clause 9.1.
+# ARTICLE 10. FORCE MAJEURE
+10.1. A Party shall be exempted from liability if it cannot perform its obligations due to an event that occurs objectively, is unforeseeable and cannot be overcome despite all necessary measures having been taken, such as natural disaster, epidemic, fire, war or a decision of a competent State authority.
+10.2. The Party affected by force majeure shall notify the other Party in writing or by email within 07 (seven) days from the date the event occurs.
+# ARTICLE 11. CONFIDENTIALITY
+11.1. The Parties shall keep confidential all price, order, design, technical and business information received from the other Party and shall not disclose it to any third party without written consent, unless required by law.
+11.2. The confidentiality obligation shall survive termination of this Contract.
+# ARTICLE 12. TERM AND TERMINATION
+12.1. This Contract is effective from {TU_NGAY} through {DEN_NGAY}. Any extension shall be made in an Appendix signed and sealed by both Parties.
+12.2. Either Party may terminate this Contract early by giving the other Party at least 30 (thirty) days' prior written notice.
+12.3. Upon expiry or termination of this Contract, the Parties shall still complete all confirmed Purchase Orders and outstanding payments.
+# ARTICLE 13. DISPUTE RESOLUTION
+13.1. This Contract is governed by the laws of Vietnam.
+13.2. Disputes shall first be settled through negotiation. If no agreement is reached within 30 (thirty) days from the date a Party gives notice of the dispute, either Party may bring the case before the competent court of the place where Party A has its head office.
+# ARTICLE 14. GENERAL PROVISIONS
+14.1. Any amendment or supplement to this Contract shall be made in writing and signed and sealed by both Parties.
+14.2. This Contract is made in 02 (two) copies of equal legal validity, with each Party keeping 01 (one) copy.
+@14.3. This Contract is made in Vietnamese and English. In the event of any discrepancy between the two languages, the Vietnamese version shall prevail.</script>
+<script src="https://cdn.jsdelivr.net/npm/docx@9.5.1/dist/index.iife.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i), DOTS='……………………………';
+const KH=['bTen','bEn','bDc','bMst','bDt','bDd','bCv','bEm','bTk','bNh','gDc','gNg','gDt'];
+const HD=['so','ngay','lang','tu','den'], A=['aTen','aEn','aDc','aMst','aDt','aDd','aCv','aEm','aCtk','aTk','aNh'];
+const DEF={aTen:'CÔNG TY TRÁCH NHIỆM HỮU HẠN LOVETEX INDUSTRIAL VIỆT NAM',aDc:'Số 212, đường số 4, KCN Amata, Phường Long Bình, Thành phố Đồng Nai, Việt Nam',aMst:'3600786729',aDt:'+84-251 393 6541',aEn:'LOVETEX INDUSTRIAL VIETNAM CO., LTD.',aCtk:'CÔNG TY TNHH LOVETEX INDUSTRIAL VIỆT NAM',aTk:'0121001335680',aNh:'Vietcombank, Chi nhánh Đồng Nai',lang:'vi'};
+const OLD={aTen:'CÔNG TY TNHH CÔNG NGHIỆP LOVETEX VIỆT NAM',aCtk:'CÔNG TY TNHH CÔNG NGHIỆP LOVETEX VIỆT NAM',aDc:'Số 212, Đường số 4, KCN Amata, Phường Long Bình, Thành phố Đồng Nai'};
+const ALL=[...HD,...KH,...A], D0={tVi:$('dVi').textContent.trim(),tZh:$('dZh').textContent.trim(),tEn:$('dEn').textContent.trim()};
+const get=(k,d)=>{try{return JSON.parse(localStorage.getItem('lvx-'+k))??d}catch{return d}};
+const put=(k,v)=>{try{localStorage.setItem('lvx-'+k,JSON.stringify(v));return true}catch{return false}};
+const pad=n=>String(n).padStart(2,'0'), iso=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const say=t=>{$('msg').textContent=t};
+const val=i=>$(i).value.trim();
+
+/* nội dung hợp đồng: danh sách khối dùng chung cho xem trước và Word */
+const MON='January February March April May June July August September October November December'.split(' ');
+const dv=(i,zh)=>{const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(val(i));return !m?'':zh==='en'?`${+m[3]} ${MON[m[2]-1]} ${m[1]}`:zh?`${m[1]}年${+m[2]}月${+m[3]}日`:`${m[3]}/${m[2]}/${m[1]}`};
+const V=(x)=>x?{x,v:1}:{x:DOTS,m:1};
+const fill=(s,zh)=>{const T={A_CHU_TK:val('aCtk'),A_SO_TK:val('aTk'),A_NGAN_HANG:val('aNh'),DIA_CHI_GIAO:val('gDc'),NGUOI_NHAN:val('gNg'),DT_NGUOI_NHAN:val('gDt'),TU_NGAY:dv('tu',zh),DEN_NGAY:dv('den',zh),SO_HD:val('so'),NGAY_HD:dv('ngay',zh),TEN_KH:val('bTen')}, N2=$('lang').value==='en'?'tiếng Anh':'tiếng Trung';
+  return s.split(/(\{[A-Z_0-9]+\})/).filter(Boolean).map(p=>{const k=p.slice(1,-1);return k==='NGON_NGU_2'?{x:N2}:p[0]==='{'&&k in T?V(T[k]):{x:p}})};
+const lines=(id,bi)=>$(id).value.split('\n').map(s=>s.trim()).filter(Boolean).filter(s=>bi||s[0]!=='@').map(s=>s.replace(/^@\s*/,''));
+function party(k,vi,zh,en,g){
+  const L=(a,z,e)=>g?`${a} / ${g==='en'?e:z}: `:`${a}: `, r=[{c:'h',r:[{x:L(vi,zh,en)},V(val(k+'Ten'))]}];
+  const add=(a,z,e,i,opt)=>{if(!opt||val(i))r.push({c:'l',r:[{x:L(a,z,e)},V(val(i))]})};
+  if(g==='en')add('Tên tiếng Anh','','English name',k+'En',1);
+  add('Địa chỉ','地址','Address',k+'Dc');add('Mã số thuế','稅號','Tax code',k+'Mst');add('Điện thoại','電話','Telephone',k+'Dt');add('Email','電子郵件','Email',k+'Em',1);
+  if(k==='b')r.push({c:'l',r:[{x:L('Số tài khoản','帳號','Account number')},V(val('bTk')),{x:'. '+L('Ngân hàng','銀行','Bank')},V(val('bNh'))]});
+  r.push({c:'l',r:[{x:L('Đại diện','代表人','Representative')},V(val(k+'Dd')),{x:'. '+L('Chức vụ','職稱','Position')},V(val(k+'Cv'))]});
+  return r}
+function build(){
+  const l=$('lang').value, g=l==='bi'?'zh':l==='en'?'en':'', B=[], R=v=>typeof v==='string'?[{x:v}]:v;
+  const P=(c,vi,zh,en)=>{B.push({c,r:R(vi)});if(g)B.push({c,z:g,r:R(g==='en'?en:zh)})};
+  P('c b','CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM','越南社會主義共和國','THE SOCIALIST REPUBLIC OF VIETNAM');
+  P('c b u','Độc lập - Tự do - Hạnh phúc','獨立 - 自由 - 幸福','Independence - Freedom - Happiness');
+  P('c t','HỢP ĐỒNG NGUYÊN TẮC MUA BÁN HÀNG HÓA','貨物買賣原則合約','FRAMEWORK SALES CONTRACT');
+  B.push({c:'c',r:[{x:g==='zh'?'Số / 合約編號: ':g?'Số / No.: ':'Số: '},V(val('so'))]});
+  P('','Căn cứ Bộ luật Dân sự số 91/2015/QH13 và các văn bản hướng dẫn thi hành;','依據第91/2015/QH13號民法典及其施行指導文件；','Pursuant to the Civil Code No. 91/2015/QH13 and its implementing documents;');
+  P('','Căn cứ Luật Thương mại số 36/2005/QH11 và các văn bản sửa đổi, bổ sung, hướng dẫn thi hành;','依據第36/2005/QH11號商業法及其修正、補充與施行指導文件；','Pursuant to the Commercial Law No. 36/2005/QH11 and its amending, supplementing and implementing documents;');
+  P('','Căn cứ nhu cầu và khả năng của hai Bên.','依據雙方之需求與能力。','Based on the needs and capabilities of both Parties.');
+  P('',[{x:'Hôm nay, ngày '},V(dv('ngay')),{x:', chúng tôi gồm:'}],[{x:'今日，'},V(dv('ngay',1)),{x:'，立約雙方為：'}],[{x:'Today, '},V(dv('ngay','en')),{x:', we are:'}]);
+  B.push(...party('a','BÊN A (BÊN BÁN)','甲方（賣方）','PARTY A (SELLER)',g),...party('b','BÊN B (BÊN MUA)','乙方（買方）','PARTY B (BUYER)',g));
+  P('','Hai Bên thống nhất ký kết Hợp đồng nguyên tắc mua bán hàng hóa (sau đây gọi là "Hợp đồng") với các điều khoản sau:','雙方同意簽訂貨物買賣原則合約（以下簡稱「合約」），條款如下：','The Parties agree to enter into this Framework Sales Contract (hereinafter referred to as the "Contract") on the following terms:');
+  const a=lines('tVi',g), z=g?lines(g==='en'?'tEn':'tZh',g):[];
+  for(let i=0;i<Math.max(a.length,z.length);i++)for(const [s,q] of [[a[i],''],[z[i],g]]){if(!s)continue;const h=s[0]==='#';B.push({c:h?'h':'',z:q,r:fill(h?s.replace(/^#\s*/,''):s,q)})}
+  const S=(vi,zh,en,k)=>[{c:'c b',r:[{x:g?`${vi} / ${g==='en'?en:zh}`:vi}]},{c:'c i',r:[{x:'(Ký, ghi rõ họ tên, đóng dấu'+(g==='zh'?' / 簽名、蓋章)':g?' / Signature, full name, seal)':')')}]},{gap:1},{c:'c b',r:[val(k)?V(val(k)):{x:' '}]}];
+  B.push({sig:[S('ĐẠI DIỆN BÊN A','甲方代表','FOR PARTY A','aDd'),S('ĐẠI DIỆN BÊN B','乙方代表','FOR PARTY B','bDd')]});
+  return B}
+
+/* xem trước */
+function pEl(b){const p=document.createElement('p');p.className=b.c||'';if(b.z)p.lang=b.z==='en'?'en':'zh-Hant';if((b.c||'').includes('i'))p.style.fontStyle='italic';
+  const box=(b.c||'').includes('u')?p.appendChild(document.createElement('span')):p;
+  for(const r of b.r){const e=document.createElement(r.v||r.m?'mark':'span');if(r.m)e.className='x';e.textContent=r.x;box.append(e)}return p}
+function render(){const f=document.createDocumentFragment();
+  for(const b of build()){if(!b.sig){f.append(pEl(b));continue}
+    const g=document.createElement('div');g.className='sig';for(const s of b.sig){const d=document.createElement('div');for(const q of s){if(q.gap){const e=document.createElement('div');e.className='gap';d.append(e)}else d.append(pEl(q))}g.append(d)}f.append(g)}
+  $('paper').replaceChildren(f);
+  const n=lines('tVi',1).length,m=lines('tZh',1).length,q=lines('tEn',1).length;$('cnt').textContent=n===m&&n===q?'Ba bản khớp số dòng.':`Số dòng: tiếng Việt ${n}, tiếng Trung ${m}, tiếng Anh ${q}. Cần bằng nhau để các đoạn đi đúng cặp.`}
+
+/* Word */
+function toWord(){const X=docx,AT=X.AlignmentType,font={ascii:'Times New Roman',hAnsi:'Times New Roman',cs:'Times New Roman',eastAsia:'PMingLiU'};
+  const par=(b,o={})=>{const c=(b.c||'').split(' '),h=c.includes('h'),t=c.includes('t');
+    return new X.Paragraph({alignment:c.includes('c')?AT.CENTER:h||c.includes('l')?AT.LEFT:AT.JUSTIFIED,keepNext:h||o.keep,keepLines:h,spacing:{before:t?240:h?160:0,after:t?120:90,line:276,lineRule:X.LineRuleType.AUTO},
+      children:b.r.map(r=>new X.TextRun({text:r.x,font,size:t?32:24,bold:h||t||c.includes('b'),italics:c.includes('i'),underline:c.includes('u')?{}:undefined}))})};
+  const no={style:X.BorderStyle.NONE,size:0,color:'FFFFFF'},bd={top:no,bottom:no,left:no,right:no,insideHorizontal:no,insideVertical:no};
+  const B=build(),lh=B.map(b=>b.c==='h'&&!b.z).lastIndexOf(true),tail=B.length-lh<=14;
+  const kids=B.flatMap((b,i)=>!b.sig?[par(b,{keep:tail&&i>=lh})]:[new X.Paragraph({keepNext:true,spacing:{before:120,after:0},children:[]}),new X.Table({width:{size:9070,type:X.WidthType.DXA},columnWidths:[4535,4535],borders:bd,rows:[new X.TableRow({cantSplit:true,children:b.sig.map(s=>new X.TableCell({width:{size:4535,type:X.WidthType.DXA},borders:{top:no,bottom:no,left:no,right:no},children:s.map(q=>q.gap?new X.Paragraph({spacing:{before:1500,after:0},children:[]}):par(q))}))})]})]);
+  const ft=ch=>new X.TextRun({children:ch,font,size:20});
+  const doc=new X.Document({title:'Hợp đồng nguyên tắc mua bán hàng hóa',creator:'LOVETEX',styles:{default:{document:{run:{font,size:24}}}},
+    sections:[{properties:{page:{size:{width:11906,height:16838},margin:{top:1134,bottom:1134,left:1701,right:1134}}},footers:{default:new X.Footer({children:[new X.Paragraph({alignment:AT.CENTER,children:[ft([(val('so')?'Số '+val('so')+'  |  ':'')+'Trang ']),ft([X.PageNumber.CURRENT]),ft([' / ']),ft([X.PageNumber.TOTAL_PAGES])]})]})},children:kids}]});
+  return X.Packer.toBlob(doc)}
+const clean=s=>s.replace(/[^\p{L}\p{M}\d ._-]+/gu,'-').replace(/\s+/g,' ').replace(/^[-. ]+|[-. ]+$/g,'');
+const need={so:'số hợp đồng',ngay:'ngày làm hợp đồng',tu:'ngày bắt đầu',den:'ngày kết thúc',bTen:'tên khách hàng',bDc:'địa chỉ khách hàng',bMst:'mã số thuế khách hàng',bDt:'điện thoại khách hàng',bDd:'người đại diện khách hàng',bCv:'chức vụ khách hàng',bTk:'số tài khoản khách hàng',bNh:'ngân hàng khách hàng',gDc:'địa chỉ giao hàng',gNg:'người nhận hàng',gDt:'điện thoại người nhận',aTk:'số tài khoản LOVETEX',aNh:'ngân hàng LOVETEX',aDd:'người đại diện LOVETEX',aCv:'chức vụ đại diện LOVETEX'};
+$('form').addEventListener('submit',async e=>{e.preventDefault();
+  if(val('tu')&&val('den')&&val('den')<val('tu')){say('Ngày kết thúc đang trước ngày bắt đầu. Hãy sửa lại rồi xuất.');$('den').focus();return}
+  if(!self.docx){say('Chưa tải được phần tạo file Word. Kiểm tra mạng rồi tải lại trang.');return}
+  $('out').disabled=true;say('Đang tạo file…');
+  try{const data=await toWord(),filename=clean(['Hop dong',val('so'),val('bTen')].filter(Boolean).join(' ')).slice(0,120)+'.docx';
+    if(self.claude?.use){const d=await claude.use('downloads');if(!d){say('Không tải file được ở chế độ xem này. Hãy mở trang trong tài khoản Claude của bạn.');return}await d.save({filename,data})}
+    else{const a=document.createElement('a');a.href=URL.createObjectURL(data);a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5e3)}
+    const miss=Object.keys(need).filter(i=>!val(i)).map(i=>need[i]);say(miss.length?`Đã xuất. Còn để trống: ${miss.join(', ')}.`:'Đã xuất file Word.')
+  }catch(err){console.error(err);say('Chưa lưu được file. Nếu bạn vừa bấm từ chối, hãy bấm Xuất lại và chọn đồng ý.')}
+  finally{$('out').disabled=false}});
+
+/* lưu và khôi phục */
+const state=()=>Object.fromEntries(ALL.map(i=>[i,$(i).value]));
+const save=()=>{const d=state();for(const i in DEF)if(i!=='lang'&&d[i]===DEF[i])delete d[i];put('draft',{...d,v:2});for(const t in D0)put(t,$(t).value===D0[t]?null:$(t).value)};
+const apply=o=>{for(const i of ALL)if(i in o)$(i).value=o[i]};
+const upd=()=>{render();save()};
+let list=get('kh',[]);
+const drawKh=n=>{$('kh').replaceChildren(new Option(list.length?'Chọn khách hàng':'Chưa có khách nào',''),...list.map(k=>new Option(k.bTen,k.bTen)));$('kh').value=n||''};
+$('luu').onclick=()=>{const n=val('bTen');if(!n){say('Hãy điền tên công ty khách hàng trước khi lưu.');$('bTen').focus();return}
+  list=[...list.filter(k=>k.bTen!==n),{...Object.fromEntries(KH.map(i=>[i,$(i).value])),bTen:n}].sort((a,b)=>a.bTen.localeCompare(b.bTen,'vi'));const ok=put('kh',list);drawKh(n);say(ok?`Đã lưu ${n}.`:'Trình duyệt này không cho lưu dữ liệu.')};
+$('kh').onchange=()=>{const k=list.find(k=>k.bTen===$('kh').value);if(k){for(const i of KH)$(i).value=k[i]||'';upd()}};
+$('xoa').onclick=()=>{const n=$('kh').value;if(!n){say('Hãy chọn khách trong danh sách trước.');return}list=list.filter(k=>k.bTen!==n);put('kh',list);drawKh();say(`Đã xóa ${n} khỏi danh sách. Thông tin vẫn còn trên biểu mẫu, bấm Lưu khách này nếu muốn giữ lại.`)};
+$('same').onclick=()=>{$('gDc').value=$('bDc').value;upd()};
+const term=y=>{const m=/^(\d+)-(\d+)-(\d+)$/.exec($('tu').value||$('ngay').value);if(!m)return;if(!$('tu').value)$('tu').value=$('ngay').value;const d=new Date(+m[1]+y,m[2]-1,+m[3]);d.setDate(d.getDate()-1);$('den').value=iso(d)};
+document.querySelectorAll('[data-y]').forEach(b=>b.onclick=()=>{term(+b.dataset.y);upd()});
+let old=null;
+$('new').onclick=()=>{if(old){apply(old);old=null;$('new').textContent='Hợp đồng mới';say('Đã lấy lại thông tin cũ.')}
+  else{old=state();for(const i of ['so','aDd','aCv',...KH])$(i).value='';$('ngay').value=$('tu').value=iso(new Date());term(1);$('kh').value='';$('new').textContent='Hoàn tác';say('Đã xóa thông tin khách hàng để làm hợp đồng mới.')}upd()};
+let undoT=null;
+$('reset').onclick=()=>{if(undoT){for(const t in undoT)$(t).value=undoT[t];undoT=null;$('reset').textContent='Khôi phục điều khoản gốc'}else{undoT=Object.fromEntries(Object.keys(D0).map(t=>[t,$(t).value]));for(const t in D0)$(t).value=D0[t];$('reset').textContent='Hoàn tác khôi phục'}upd()};
+$('form').addEventListener('input',e=>{if(e.target.id==='kh')return;if(old){old=null;$('new').textContent='Hợp đồng mới'}if(undoT&&/^t[VZE]/.test(e.target.id)){undoT=null;$('reset').textContent='Khôi phục điều khoản gốc'}upd()});
+for(const t in D0)$(t).value=(get(t,null)??D0[t]).replace('bằng tiếng Việt và tiếng Trung.','bằng tiếng Việt và {NGON_NGU_2}.');
+apply(DEF);$('ngay').value=$('tu').value=iso(new Date());term(1);
+const draft=get('draft',null);if(draft){if(!draft.v){if(draft.aDd==='CHOU YIN CHUN'&&!('aEn' in draft))draft.aDd=draft.aCv='';for(const i of ['aTen','aDc','aCtk','aTk','aNh'])if(!draft[i]||draft[i]===OLD[i])delete draft[i]}apply(draft)}
+drawKh();render();
+self.claude?.hot?.snapshot?.(()=>{const s=state();delete s.aTk;delete s.bTk;return s});
+self.claude?.hot?.ready?.(d=>{if(!get('draft',null)&&d?.ngay){apply(d);render()}});
+}
+</script></body></html>
